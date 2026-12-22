@@ -37,13 +37,13 @@
       "name": "PITECO Connect Extended",
       "publisher": "AGIC",
       "id": "eff26acc-40e9-43d4-9d39-58053f6cb37b",
-      "version": "1.0.0.0",
+      "version": "1.0.0.1",
       "application": "24.0.0.0",
-      "platform": "1.0.0.1",
+      "platform": "1.0.0.0",
       "bcVersion": "24",
       "path": "PITECO Connect Extended/24/AGIC_PITECO Connect Extended_1.0.0.1.app",
-      "sha256": "11D135E8FEFF6EE72867749E7F48E15C56D528038071E67EA8427DC2D943F387",
-      "size": 26505,
+      "sha256": "129AABFD2470C6C2022E8385E93DE6221CE5B1000733693E001F2A1D0B3047F8",
+      "size": 26422,
       "dependencies": [
         {
           "Id": "f7c4dc4c-dbe9-46c3-ae81-23771de81978",
