@@ -39,9 +39,9 @@
       "id": "eff26acc-40e9-43d4-9d39-58053f6cb37b",
       "version": "1.0.0.0",
       "application": "24.0.0.0",
-      "platform": "1.0.0.0",
+      "platform": "1.0.0.1",
       "bcVersion": "24",
-      "path": "PITECO Connect Extended/24/AGIC_PITECO Connect Extended_1.0.0.0.app",
+      "path": "PITECO Connect Extended/24/AGIC_PITECO Connect Extended_1.0.0.1.app",
       "sha256": "11D135E8FEFF6EE72867749E7F48E15C56D528038071E67EA8427DC2D943F387",
       "size": 26505,
       "dependencies": [
